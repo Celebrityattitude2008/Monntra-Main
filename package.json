@@ -1,0 +1,40 @@
+{
+  "name": "montra-finance",
+  "version": "1.0.0",
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "expo export --platform web"
+  },
+  "dependencies": {
+    "@expo-google-fonts/inter": "^0.4.2",
+    "@expo/metro-runtime": "*",
+    "@expo/vector-icons": "^15.1.1",
+    "@google/generative-ai": "^0.24.1",
+    "@react-native-async-storage/async-storage": "*",
+    "@tanstack/react-query": "^5.100.10",
+    "babel-plugin-module-resolver": "^5.0.2",
+    "babel-preset-expo": "*",
+    "expo": "^55.0.24",
+    "expo-font": "*",
+    "expo-haptics": "*",
+    "expo-image-picker": "*",
+    "expo-router": "*",
+    "expo-splash-screen": "*",
+    "expo-status-bar": "*",
+    "firebase": "^12.13.0",
+    "react": "*",
+    "react-dom": "*",
+    "react-native": "*",
+    "react-native-gesture-handler": "*",
+    "react-native-keyboard-controller": "*",
+    "react-native-reanimated": "*",
+    "react-native-safe-area-context": "*",
+    "react-native-screens": "*",
+    "react-native-web": "^0.21.0"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.2"
+  }
+}

@@ -1,0 +1,36 @@
+.privacy-body { display: flex; flex-direction: column; gap: 16px; margin-top: 8px; }
+.pw-form { display: flex; flex-direction: column; gap: 14px; }
+.privacy-items { display: flex; flex-direction: column; gap: 14px; }
+.privacy-item {
+  display: flex; align-items: flex-start; gap: 14px;
+  padding: 12px; border-radius: var(--r-sm);
+  background: var(--surf-md); border: 1px solid var(--border);
+}
+.privacy-icon { font-size: 1.2rem; flex-shrink: 0; margin-top: 1px; }
+.privacy-label { font-size: 0.9rem; font-weight: 600; margin-bottom: 2px; }
+.privacy-desc  { font-size: 0.78rem; color: var(--muted); line-height: 1.4; }
+
+.danger-zone { border-color: rgba(248,113,113,0.25) !important; }
+.danger-title { color: var(--danger) !important; }
+.danger-btn {
+  margin-top: 14px; width: 100%; padding: 13px;
+  border-radius: var(--r-sm); background: rgba(248,113,113,0.12);
+  border: 1px solid rgba(248,113,113,0.3);
+  color: var(--danger); font-weight: 700; font-size: 0.9rem;
+  cursor: pointer; transition: all 0.2s;
+}
+.danger-btn:hover { background: rgba(248,113,113,0.22); }
+.danger-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+.delete-confirm { display: flex; flex-direction: column; gap: 12px; margin-top: 12px; }
+.delete-actions { display: flex; gap: 10px; }
+.delete-actions .secondary-btn { flex: 1; }
+.delete-actions .danger-btn { flex: 1; margin-top: 0; }
+
+.settings-topbar {
+  display: flex; align-items: center; gap: 16px;
+  padding: 20px 0 8px;
+}
+.settings-title { font-size: 1.2rem; font-weight: 800; }
+.settings-section { padding: 20px; margin-bottom: 0; }
+.section-title { font-size: 0.95rem; font-weight: 700; margin-bottom: 16px; color: var(--text); }
+.settings-hint { font-size: 0.78rem; color: var(--muted); margin-top: 4px; line-height: 1.5; }

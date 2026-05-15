@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "659772633871",
+    "project_id": "montra-app-317c1",
+    "storage_bucket": "montra-app-317c1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:659772633871:android:75e08619568f759373447a",
+        "android_client_info": {
+          "package_name": "com.zti.montra"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "659772633871-27rrvuc0vq1msl6ppvptdt17iu1hqabb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLSmuJ5yLuoZKD4_MgkaPflFByiNRsBTM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "659772633871-27rrvuc0vq1msl6ppvptdt17iu1hqabb.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

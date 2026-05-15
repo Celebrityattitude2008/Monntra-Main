@@ -1,0 +1,40 @@
+.notif-body { display: flex; flex-direction: column; gap: 16px; margin-top: 8px; }
+.permission-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
+.permission-info { flex: 1; }
+.permission-status { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+.status-dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
+.status-text { font-size: 0.9rem; font-weight: 700; }
+.enable-btn { width: auto; padding: 10px 20px; flex-shrink: 0; }
+.notif-options { display: flex; flex-direction: column; gap: 16px; }
+.notif-option { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.notif-option-text { flex: 1; }
+.theme-label { font-size: 0.9rem; font-weight: 600; margin-bottom: 2px; }
+
+.toggle {
+  width: 52px; height: 28px; border-radius: 999px;
+  background: var(--surf-md); border: 1px solid var(--border-hi);
+  position: relative; cursor: pointer; transition: background 0.3s; flex-shrink: 0;
+}
+.toggle.on { background: linear-gradient(135deg, var(--blue), var(--purple)); border-color: transparent; }
+.toggle-knob {
+  position: absolute; top: 3px; left: 3px;
+  width: 20px; height: 20px; border-radius: 50%;
+  background: #fff; transition: transform 0.3s; display: block;
+}
+.toggle.on .toggle-knob { transform: translateX(24px); }
+
+.privacy-items { display: flex; flex-direction: column; gap: 12px; }
+.privacy-item {
+  display: flex; align-items: flex-start; gap: 12px;
+  padding: 12px; border-radius: var(--r-sm);
+  background: var(--surf-md); border: 1px solid var(--border);
+}
+.privacy-icon  { font-size: 1.1rem; flex-shrink: 0; }
+.privacy-label { font-size: 0.88rem; font-weight: 600; margin-bottom: 2px; }
+.privacy-desc  { font-size: 0.76rem; color: var(--muted); line-height: 1.4; }
+
+.settings-topbar { display: flex; align-items: center; gap: 16px; padding: 20px 0 8px; }
+.settings-title  { font-size: 1.2rem; font-weight: 800; }
+.settings-section { padding: 20px; }
+.section-title   { font-size: 0.95rem; font-weight: 700; margin-bottom: 16px; }
+.settings-hint   { font-size: 0.78rem; color: var(--muted); line-height: 1.5; }

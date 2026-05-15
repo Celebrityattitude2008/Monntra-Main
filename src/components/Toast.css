@@ -1,0 +1,13 @@
+.toast {
+  position: fixed; bottom: 90px; left: 50%; transform: translateX(-50%) translateY(20px);
+  background: rgba(15,23,42,0.92); color: #eef4ff;
+  padding: 12px 22px; border-radius: 999px;
+  font-size: 0.88rem; font-weight: 600;
+  border: 1px solid rgba(255,255,255,0.12);
+  backdrop-filter: blur(20px);
+  opacity: 0; transition: opacity 0.3s, transform 0.3s;
+  z-index: 999; pointer-events: none;
+  white-space: nowrap; max-width: calc(100vw - 32px);
+  text-overflow: ellipsis; overflow: hidden;
+}
+.toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }

@@ -1,0 +1,46 @@
+.ob-topbar {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 20px 0 28px;
+}
+.ob-logo { height: 38px; border-radius: 10px; }
+.pill-btn {
+  padding: 8px 16px; border-radius: 999px;
+  background: var(--surf); border: 1px solid var(--border-hi);
+  color: var(--text); font-size: 0.88rem; font-weight: 600;
+  backdrop-filter: blur(12px);
+}
+.ob-card { padding: 30px 24px; }
+.step-pill {
+  display: inline-flex; align-items: center;
+  padding: 5px 14px; border-radius: 999px;
+  background: linear-gradient(135deg, rgba(37,99,235,0.2), rgba(16,185,129,0.2));
+  border: 1px solid rgba(37,99,235,0.25);
+  color: var(--green); font-size: 0.75rem; font-weight: 700;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  margin-bottom: 24px;
+}
+.ob-emoji {
+  font-size: 5.5rem; text-align: center;
+  margin: 20px 0 26px;
+  animation: floatEmoji 3.5s ease-in-out infinite;
+  filter: drop-shadow(0 12px 28px rgba(37,99,235,0.35));
+}
+@keyframes floatEmoji {
+  0%,100% { transform: translateY(0) rotate(-2deg); }
+  50%      { transform: translateY(-12px) rotate(2deg); }
+}
+.ob-title {
+  font-size: 1.8rem; font-weight: 800;
+  line-height: 1.2; letter-spacing: -0.025em; margin-bottom: 12px;
+}
+.ob-copy {
+  color: var(--muted); line-height: 1.65;
+  font-size: 0.92rem; margin-bottom: 28px;
+}
+.pager { display: flex; gap: 6px; margin-bottom: 28px; }
+.dot {
+  width: 8px; height: 8px; border-radius: 999px;
+  background: var(--border-hi); transition: all 0.35s ease;
+}
+.dot.active { width: 30px; background: linear-gradient(90deg, var(--blue), var(--green)); }
+.ob-actions { display: flex; gap: 12px; align-items: center; }

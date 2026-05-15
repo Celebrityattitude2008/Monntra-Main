@@ -1,0 +1,31 @@
+.modal-overlay {
+  position: fixed; inset: 0;
+  display: grid; place-items: end center;
+  z-index: 60; padding-bottom: 0;
+}
+.modal-backdrop {
+  position: absolute; inset: 0;
+  background: rgba(0,0,0,0.65); backdrop-filter: blur(6px);
+}
+.modal-card {
+  position: relative; width: min(100vw, 500px);
+  border-radius: 28px 28px 0 0; padding: 28px 24px 40px;
+  z-index: 1; animation: slideUp 0.35s cubic-bezier(0.34,1.56,0.64,1);
+}
+.modal-hd {
+  display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 22px;
+}
+.modal-sub  { font-size: 0.75rem; color: var(--muted); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+.modal-title{ font-size: 1.3rem; font-weight: 800; margin-top: 4px; }
+.close-btn {
+  width: 36px; height: 36px; border-radius: 10px;
+  background: var(--surf-hi); border: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--muted); font-size: 0.9rem; cursor: pointer;
+  transition: all 0.2s; flex-shrink: 0;
+}
+.close-btn:hover { background: var(--danger); color: #fff; border-color: transparent; }
+.modal-form { display: flex; flex-direction: column; gap: 18px; }
+.cat-chips {
+  display: grid; grid-template-columns: repeat(2,1fr); gap: 8px; margin-top: 8px;
+}

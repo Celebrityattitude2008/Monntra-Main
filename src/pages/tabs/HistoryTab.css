@@ -1,0 +1,19 @@
+.history-tab { padding-top: 20px; }
+.history-controls { display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; }
+.filter-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.tx-list { display: flex; flex-direction: column; gap: 10px; }
+.tx-row {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 12px; padding: 14px 16px; border-radius: var(--r-sm);
+  background: var(--surf-md); border: 1px solid var(--border); transition: background 0.2s;
+}
+.tx-row:hover { background: var(--surf-hi); }
+.tx-meta { display: flex; align-items: center; gap: 12px; flex: 1; min-width: 0; }
+.tx-icon {
+  width: 42px; height: 42px; border-radius: 13px; flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--surf); border: 1px solid var(--border); font-size: 1.3rem;
+}
+.tx-text h3 { font-size: 0.9rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tx-text span { font-size: 0.74rem; color: var(--muted); }
+.tx-amount { font-size: 0.9rem; font-weight: 800; color: var(--danger); flex-shrink: 0; }

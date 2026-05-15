@@ -1,0 +1,23 @@
+.bottom-nav {
+  position: fixed; bottom: 14px;
+  left: 50%; transform: translateX(-50%);
+  width: calc(100% - 32px); max-width: 448px;
+  display: flex; align-items: center;
+  padding: 8px 6px; border-radius: 26px;
+  z-index: 50;
+  border: 1px solid var(--border-hi);
+  box-shadow: 0 16px 48px rgba(0,0,0,0.5);
+}
+.nav-btn {
+  display: flex; flex-direction: column; align-items: center;
+  justify-content: center; gap: 4px; flex: 1;
+  padding: 10px 8px; border-radius: 18px;
+  color: var(--dim); font-size: 0.62rem; font-weight: 700;
+  letter-spacing: 0.04em; transition: all 0.2s;
+  border: none; cursor: pointer; background: none;
+}
+.nav-btn svg { width: 20px; height: 20px; transition: stroke 0.2s; }
+.nav-btn.active {
+  background: linear-gradient(135deg, rgba(37,99,235,0.22), rgba(124,58,237,0.22));
+  color: var(--blue-light);
+}

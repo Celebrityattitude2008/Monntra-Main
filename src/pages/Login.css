@@ -1,0 +1,35 @@
+.login-screen {
+  position: fixed; inset: 0;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  padding: 24px; overflow-y: auto; z-index: 10;
+}
+.login-orb {
+  position: absolute; border-radius: 50%; filter: blur(70px); pointer-events: none;
+}
+.login-orb.orb1 { width:420px;height:420px; background:var(--blue-glow); top:-100px; left:-100px; }
+.login-orb.orb2 { width:320px;height:320px; background:var(--green-glow); bottom:-80px; right:-80px; }
+
+.login-shell {
+  width: 100%; max-width: 420px;
+  display: flex; flex-direction: column; gap: 24px;
+  position: relative; z-index: 1;
+  animation: fadeUp 0.5s ease both;
+}
+.login-brand { display: flex; align-items: center; gap: 16px; }
+.login-logo {
+  width: 68px; height: 68px; border-radius: 20px; object-fit: cover;
+  box-shadow: 0 8px 32px var(--blue-glow); flex-shrink: 0;
+}
+.login-title { font-size: 1.85rem; font-weight: 800; letter-spacing: -0.03em; }
+.login-sub   { color: var(--muted); font-size: 0.9rem; margin-top: 4px; }
+.login-card  { padding: 28px; display: flex; flex-direction: column; gap: 20px; }
+.login-form  { display: flex; flex-direction: column; gap: 16px; }
+.auth-divider {
+  display: flex; align-items: center; gap: 12px;
+  color: var(--dim); font-size: 0.82rem;
+}
+.auth-divider::before, .auth-divider::after {
+  content:''; flex:1; height:1px; background: var(--border);
+}
+.login-footer { text-align: center; color: var(--dim); font-size: 0.82rem; }

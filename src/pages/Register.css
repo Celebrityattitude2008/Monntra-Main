@@ -1,0 +1,33 @@
+.reg-topbar { padding: 16px 0 4px; }
+.reg-shell { padding: 26px 22px; margin-top: 12px; }
+.section-badge {
+  display: inline-flex; align-items: center;
+  padding: 5px 12px; border-radius: 999px;
+  background: linear-gradient(135deg, rgba(37,99,235,0.18), rgba(16,185,129,0.18));
+  border: 1px solid rgba(37,99,235,0.22);
+  color: var(--green); font-size: 0.72rem; font-weight: 700;
+  letter-spacing: 0.1em; text-transform: uppercase;
+}
+.reg-title {
+  font-size: 1.7rem; font-weight: 800;
+  letter-spacing: -0.025em; margin: 12px 0 6px;
+}
+.reg-copy { color: var(--muted); font-size: 0.88rem; line-height: 1.5; margin-bottom: 24px; }
+.reg-form { display: flex; flex-direction: column; gap: 16px; }
+.uni-field { display: flex; flex-direction: column; position: relative; }
+.suggestions {
+  list-style: none; position: absolute; left: 0; right: 0;
+  top: 100%; margin-top: 6px;
+  border-radius: var(--r-sm); overflow: hidden;
+  border: 1px solid var(--border-hi);
+  background: var(--bg2); backdrop-filter: blur(24px);
+  max-height: 230px; overflow-y: auto;
+  z-index: 20; box-shadow: var(--shadow);
+}
+.suggestions li {
+  padding: 13px 16px; cursor: pointer;
+  font-size: 0.88rem; color: var(--text);
+  border-bottom: 1px solid var(--border); transition: background 0.15s;
+}
+.suggestions li:last-child { border-bottom: none; }
+.suggestions li:hover { background: rgba(37,99,235,0.18); }
